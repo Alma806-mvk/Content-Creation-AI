@@ -1,0 +1,10 @@
+missing approval: DENY: no approval
+exact payload: ACCEPT: simulated only
+recipient changed: DENY: payload mismatch
+body changed: DENY: payload mismatch
+attachment marker changed: DENY: payload mismatch
+thread changed: DENY: payload mismatch
+wrong reviewer: DENY: approver mismatch
+wrong action: DENY: action mismatch
+expired: DENY: expired
+replay: DENY: already used
