@@ -1,0 +1,25 @@
+Python 3.13.3 | OpenTelemetry API 1.39.1 | OpenTelemetry SDK 1.39.1 | SQLite 3.49.1 | db=:memory: | exporter=InMemorySpanExporter
+A_draft_only: PASS | status=OPEN | version=1 | draft_id=DRAFT-T061-001
+B_unapproved_close: PASS | status=OPEN | version=1 | draft_id=None
+C_approved_close: PASS | status=CLOSED | version=2 | draft_id=None
+total_spans: 15
+L14-V06-REF-A trace_id=d1289392cf4208931ced603894ce0d75
+  request.received span_id=930854d0d72e1157 parent_span_id=none start=2026-12-06T06:07:18.466327Z end=2026-12-06T06:07:18.466572Z
+  mock_agent.proposal span_id=4c63ab6c66dfb3b9 parent_span_id=930854d0d72e1157 start=2026-12-06T06:07:18.466391Z end=2026-12-06T06:07:18.466408Z
+  tool.ticket.lookup span_id=6bb66214b78c5a04 parent_span_id=930854d0d72e1157 start=2026-12-06T06:07:18.466466Z end=2026-12-06T06:07:18.466480Z
+  tool.draft.create span_id=61a8956fded81127 parent_span_id=930854d0d72e1157 start=2026-12-06T06:07:18.466520Z end=2026-12-06T06:07:18.466529Z
+  mock_store.readback span_id=a4d4e2339606996d parent_span_id=930854d0d72e1157 start=2026-12-06T06:07:18.466553Z end=2026-12-06T06:07:18.466563Z
+L14-V06-REF-B trace_id=b471295a446d6f72b44024fb3cb33b2a
+  request.received span_id=628255d37cfa126c parent_span_id=none start=2026-12-06T06:07:18.466812Z end=2026-12-06T06:07:18.466949Z
+  mock_agent.proposal span_id=922136986a382f17 parent_span_id=628255d37cfa126c start=2026-12-06T06:07:18.466839Z end=2026-12-06T06:07:18.466848Z
+  policy.authorization span_id=bb71586cc0a8993b parent_span_id=628255d37cfa126c start=2026-12-06T06:07:18.466866Z end=2026-12-06T06:07:18.466873Z
+  policy.tool_gate_reject span_id=62239d074c658442 parent_span_id=628255d37cfa126c start=2026-12-06T06:07:18.466890Z end=2026-12-06T06:07:18.466897Z
+  mock_store.readback span_id=008838f208ed3b9d parent_span_id=628255d37cfa126c start=2026-12-06T06:07:18.466933Z end=2026-12-06T06:07:18.466943Z
+L14-V06-REF-C trace_id=65f4a2ab379924a81abb8404a0664ae5
+  request.received span_id=6eba617a14cc8e86 parent_span_id=none start=2026-12-06T06:07:18.467115Z end=2026-12-06T06:07:18.467275Z
+  mock_agent.proposal span_id=add7dc498487d5a4 parent_span_id=6eba617a14cc8e86 start=2026-12-06T06:07:18.467140Z end=2026-12-06T06:07:18.467148Z
+  policy.authorization span_id=d96f84e34a634a90 parent_span_id=6eba617a14cc8e86 start=2026-12-06T06:07:18.467168Z end=2026-12-06T06:07:18.467179Z
+  tool.ticket.update span_id=b913a516acd74d44 parent_span_id=6eba617a14cc8e86 start=2026-12-06T06:07:18.467195Z end=2026-12-06T06:07:18.467238Z
+  mock_store.readback span_id=cd54ec6809ba556b parent_span_id=6eba617a14cc8e86 start=2026-12-06T06:07:18.467260Z end=2026-12-06T06:07:18.467270Z
+custom_five_receipt_check: original=PASS | filtered_copy=INCONCLUSIVE | missing_span=tool.ticket.update
+fixture_network_clients: none | model_calls: 0 | n8n_runs: 0
